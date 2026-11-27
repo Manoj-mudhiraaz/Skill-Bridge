@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <title>SkillBridge | Practical Learning Through Voice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-mark">SB</div>
+    <div><strong>SkillBridge</strong><span>Practical learning through voice</span></div>
+    <span class="tag">VOICE-FIRST DEMO</span>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">LEARN BY DOING</p>
+      <h1>Build confidence by <span>speaking it out.</span></h1>
+      <p class="sub">Practice a real job interview, answer out loud, and get instant feedback. No forms. No pressure. Just practice.</p>
+    </section>
+
+    <section class="panel" id="setupPanel">
+      <div class="panel-head">
+        <div><p class="eyebrow">YOUR PRACTICE SESSION</p><h2>Let's get started</h2></div>
+        <div class="step-count">3 questions · ~4 minutes</div>
+      </div>
+      <label for="language">Choose your speaking language</label>
+      <select id="language">
+        <option value="en-IN">English (India)</option>
+        <option value="te-IN">తెలుగు (Telugu)</option>
+        <option value="hi-IN">हिन्दी (Hindi)</option>
+      </select>
+      <div class="scenario">
+        <div class="scenario-icon">🎤</div>
+        <div><strong>Fresher job interview</strong><p>Practice introducing yourself, explaining your strengths, and responding to a workplace situation.</p></div>
+      </div>
+      <button class="primary" id="startBtn">Start voice practice <span>→</span></button>
+      <p class="hint">For the best experience, open this page in Google Chrome or Microsoft Edge and allow microphone access.</p>
+    </section>
+
+    <section class="panel practice hidden" id="practicePanel">
+      <div class="panel-head">
+        <div><p class="eyebrow" id="questionLabel">QUESTION 1 OF 3</p><h2>Listen, then speak</h2></div>
+        <div class="step-count" id="progressText">1 / 3</div>
+      </div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="question-card">
+        <span class="q-icon">❝</span>
+        <p id="questionText"></p>
+        <button class="listen-btn" id="repeatBtn">🔊 Hear question again</button>
+      </div>
+      <div class="voice-area">
+        <button class="mic" id="micBtn" aria-label="Start recording">🎙</button>
+        <strong id="micStatus">Tap the microphone and speak</strong>
+        <p id="micHelp">Your spoken answer will appear below.</p>
+      </div>
+      <label for="transcript">Your answer</label>
+      <textarea id="transcript" rows="4" placeholder="Your voice answer will appear here. You can edit it if needed..."></textarea>
+      <div class="actions">
+        <button class="secondary" id="clearBtn">Clear answer</button>
+        <button class="primary" id="evaluateBtn">Get feedback →</button>
+      </div>
+      <p class="hint" id="supportNote"></p>
+    </section>
+
+    <section class="panel hidden" id="feedbackPanel">
+      <div class="panel-head"><div><p class="eyebrow">YOUR PRACTICE FEEDBACK</p><h2>Good effort. Keep improving!</h2></div></div>
+      <div class="score-row"><div class="score-circle"><strong id="score">0</strong><span>/ 10</span></div><div><strong id="feedbackTitle">Your answer review</strong><p id="feedbackSummary"></p></div></div>
+      <div class="feedback-grid">
+        <div><span class="feedback-icon">✓</span><strong>What went well</strong><p id="strengthText"></p></div>
+        <div><span class="feedback-icon improve">↗</span><strong>Try improving</strong><p id="improveText"></p></div>
+      </div>
+      <div class="sample"><p class="eyebrow">A STRONGER WAY TO ANSWER</p><p id="sampleText"></p></div>
+      <div class="actions">
+        <button class="secondary" id="speakFeedbackBtn">🔊 Hear feedback</button>
+        <button class="primary" id="nextBtn">Next question →</button>
+      </div>
+    </section>
+
+    <section class="panel hidden" id="completePanel">
+      <div class="complete-icon">🏁</div>
+      <p class="eyebrow">SESSION COMPLETE</p>
+      <h2>You showed up. That's progress.</h2>
+      <div class="final-score"><strong id="finalScore">0</strong><span>/ 30 points</span></div>
+      <p id="completionMessage">You completed all three practice questions.</p>
+      <button class="primary" id="restartBtn">Practice again ↻</button>
+    </section>
+
+    <footer>SkillBridge is a learning prototype. Feedback is automated and is not a hiring decision.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
